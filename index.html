@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <!-- Мета-теги -->
+    <meta charset="UTF-8"> <!-- Кодировка UTF-8 для поддержки русского языка -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Адаптивность для мобильных -->
+    <meta name="description" content="EduFind - платформа для поиска бесплатных учебников и докладов"> <!-- Описание для поисковиков -->
+    
+    <!-- Заголовок вкладки -->
+    <title>УчебникAI - Бесплатные учебники для школьников</title>
+    
+    <!-- Подключение шрифтов Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Подключение иконок Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Подключение файла стилей -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ==================== НАВИГАЦИЯ ==================== -->
+    <nav class="navbar"> <!-- Контейнер навигации -->
+        <div class="container"> <!-- Ограничитель ширины -->
+            <div class="logo"> <!-- Логотип сайта -->
+                <i class="fas fa-graduation-cap"></i> <!-- Иконка выпускной шапочки -->
+                <span>УчебникAI</span> <!-- Название -->
+            </div>
+            <ul class="nav-links"> <!-- Список ссылок навигации -->
+                <li><a href="#home">Главная</a></li> <!-- Ссылка на главный экран -->
+                <li><a href="#about">О проекте</a></li> <!-- Ссылка о проекте -->
+                <li><a href="#how-to-use">Как пользоваться</a></li> <!-- Инструкция -->
+                <li><a href="#contacts">Контакты</a></li> <!-- Контакты -->
+            </ul>
+            <div class="burger"> <!-- Кнопка мобильного меню (гамбургер) -->
+                <div class="line1"></div> <!-- Первая полоска -->
+                <div class="line2"></div> <!-- Вторая полоска -->
+                <div class="line3"></div> <!-- Третья полоска -->
+            </div>
+        </div>
+    </nav>
+
+    <!-- ==================== ГЛАВНЫЙ ЭКРАН ==================== -->
+    <section id="home" class="hero"> <!-- Секция главного экрана -->
+        <div class="container"> <!-- Контейнер -->
+            <div class="hero-content"> <!-- Контент героя -->
+                <h1>Найди учебник за секунду</h1> <!-- Заголовок -->
+                <p>Бесплатная платформа для поиска учебников, докладов и учебных материалов для школьников 1-11 классов</p> <!-- Подзаголовок -->
+                <a href="#how-to-use" class="btn-primary"> <!-- Кнопка призыва к действию -->
+                    <i class="fas fa-search"></i> <!-- Иконка лупы -->
+                    Начать поиск
+                </a>
+            </div>
+            <div class="hero-image"> <!-- Изображение справа -->
+                <i class="fas fa-book-open"></i> <!-- Большая иконка книги -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== О ПРОЕКТЕ ==================== -->
+    <section id="about" class="about"> <!-- Секция "О проекте" -->
+        <div class="container"> <!-- Контейнер -->
+            <h2 class="section-title">О проекте</h2> <!-- Заголовок секции -->
+            <div class="about-grid"> <!-- Сетка с карточками -->
+                <div class="about-card"> <!-- Карточка 1 -->
+                    <div class="icon-box"> <!-- Контейнер иконки -->
+                        <i class="fas fa-book"></i> <!-- Иконка книги -->
+                    </div>
+                    <h3>Библиотека учебников</h3> <!-- Заголовок карточки -->
+                    <p>Более 500 учебников по всем предметам для 1-11 классов. Все материалы бесплатны и доступны для скачивания.</p> <!-- Описание -->
+                </div>
+                <div class="about-card"> <!-- Карточка 2 -->
+                    <div class="icon-box"> <!-- Контейнер иконки -->
+                        <i class="fas fa-search"></i> <!-- Иконка лупы -->
+                    </div>
+                    <h3>Умный поиск</h3> <!-- Заголовок карточки -->
+                    <p>ИИ-помощник найдет нужный учебник по названию, предмету или классу. Просто введите запрос!</p> <!-- Описание -->
+                </div>
+                <div class="about-card"> <!-- Карточка 3 -->
+                    <div class="icon-box"> <!-- Контейнер иконки -->
+                        <i class="fas fa-chalkboard"></i> <!-- Иконка школьной доски -->
+                    </div>
+                    <h3>Доклады и рефераты</h3> <!-- Заголовок карточки -->
+                    <p>Готовые материалы для выступлений и домашних заданий по всем школьным предметам.</p> <!-- Описание -->
+                </div>
+            </div>
+            <div class="about-text"> <!-- Текстовый блок -->
+                <h3>Наша миссия</h3> <!-- Подзаголовок -->
+                <p>УчебникAI создан для того, чтобы каждый школьник имел свободный доступ к качественным учебным материалам. Мы верим, что образование должно быть доступным всем без исключения.</p> <!-- Текст миссии -->
+                <p>Наша платформа использует современные технологии для быстрого и удобного поиска нужной литературы.</p> <!-- Дополнительный текст -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== КАК ПОЛЬЗОВАТЬСЯ ==================== -->
+    <section id="how-to-use" class="how-to-use"> <!-- Секция инструкции -->
+        <div class="container"> <!-- Контейнер -->
+            <h2 class="section-title">Как пользоваться</h2> <!-- Заголовок -->
+            <div class="steps"> <!-- Контейнер шагов -->
+                <div class="step"> <!-- Шаг 1 -->
+                    <div class="step-number">1</div> <!-- Номер шага -->
+                    <div class="step-icon"> <!-- Иконка шага -->
+                        <i class="fas fa-keyboard"></i> <!-- Иконка клавиатуры -->
+                    </div>
+                    <h3>Введите запрос</h3> <!-- Заголовок шага -->
+                    <p>Опишите, что вы ищете: предмет, класс, тему или название учебника</p> <!-- Описание -->
+                </div>
+                <div class="step"> <!-- Шаг 2 -->
+                    <div class="step-number">2</div> <!-- Номер шага -->
+                    <div class="step-icon"> <!-- Иконка шага -->
+                        <i class="fas fa-magic"></i> <!-- Иконка волшебства (ИИ) -->
+                    </div>
+                    <h3>ИИ обработает</h3> <!-- Заголовок шага -->
+                    <p>Наш алгоритм найдет наиболее подходящие материалы по вашему запросу</p> <!-- Описание -->
+                </div>
+                <div class="step"> <!-- Шаг 3 -->
+                    <div class="step-number">3</div> <!-- Номер шага -->
+                    <div class="step-icon"> <!-- Иконка шага -->
+                        <i class="fas fa-download"></i> <!-- Иконка скачивания -->
+                    </div>
+                    <h3>Скачайте бесплатно</h3> <!-- Заголовок шага -->
+                    <p>Получите доступ к учебнику или докладу в формате PDF без регистрации</p> <!-- Описание -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== ПРЕИМУЩЕСТВА ==================== -->
+    <section class="features"> <!-- Секция преимуществ -->
+        <div class="container"> <!-- Контейнер -->
+            <h2 class="section-title">Почему УчебникAI</h2> <!-- Заголовок -->
+            <div class="features-grid"> <!-- Сетка преимуществ -->
+                <div class="feature"> <!-- Преимущество 1 -->
+                    <i class="fas fa-check-circle"></i> <!-- Иконка галочки -->
+                    <h4>100% бесплатно</h4> <!-- Заголовок -->
+                    <p>Все материалы доступны без оплаты</p> <!-- Описание -->
+                </div>
+                <div class="feature"> <!-- Преимущество 2 -->
+                    <i class="fas fa-bolt"></i> <!-- Иконка молнии -->
+                    <h4>Быстрый поиск</h4> <!-- Заголовок -->
+                    <p>Результаты за доли секунды</p> <!-- Описание -->
+                </div>
+                <div class="feature"> <!-- Преимущество 3 -->
+                    <i class="fas fa-mobile-alt"></i> <!-- Иконка телефона -->
+                    <h4>Удобно с любого устройства</h4> <!-- Заголовок -->
+                    <p>Работает на телефонах и планшетах</p> <!-- Описание -->
+                </div>
+                <div class="feature"> <!-- Преимущество 4 -->
+                    <i class="fas fa-shield-alt"></i> <!-- Иконка щита -->
+                    <h4>Безопасно</h4> <!-- Заголовок -->
+                    <p>Проверенные учебные материалы</p> <!-- Описание -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== КОНТАКТЫ ==================== -->
+    <section id="contacts" class="contacts"> <!-- Секция контактов -->
+        <div class="container"> <!-- Контейнер -->
+            <h2 class="section-title">Контакты</h2> <!-- Заголовок -->
+            <div class="contacts-wrapper"> <!-- Обертка контактов -->
+                <div class="contact-info"> <!-- Информация о контактах -->
+                    <div class="contact-item"> <!-- Элемент контакта 1 -->
+                        <i class="fas fa-envelope"></i> <!-- Иконка почты -->
+                        <div>
+                            <h4>Email</h4> <!-- Заголовок -->
+                            <p>info@edufind.ru</p> <!-- Email -->
+                        </div>
+                    </div>
+                    <div class="contact-item"> <!-- Элемент контакта 2 -->
+                        <i class="fas fa-phone"></i> <!-- Иконка телефона -->
+                        <div>
+                            <h4>Телефон</h4> <!-- Заголовок -->
+                            <p>+7 (999) 123-45-67</p> <!-- Телефон -->
+                        </div>
+                    </div>
+                    <div class="contact-item"> <!-- Элемент контакта 3 -->
+                        <i class="fas fa-map-marker-alt"></i> <!-- Иконка локации -->
+                        <div>
+                            <h4>Адрес</h4> <!-- Заголовок -->
+                            <p>г. Москва, ул. Образования, д. 1</p> <!-- Адрес -->
+                        </div>
+                    </div>
+                    <div class="social-links"> <!-- Социальные сети -->
+                        <a href="#" class="social-link"><i class="fab fa-vk"></i></a> <!-- ВК -->
+                        <a href="#" class="social-link"><i class="fab fa-telegram"></i></a> <!-- Telegram -->
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a> <!-- YouTube -->
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm"> <!-- Форма обратной связи -->
+                    <h3>Напишите нам</h3> <!-- Заголовок формы -->
+                    <div class="form-group"> <!-- Группа поля ввода -->
+                        <input type="text" id="name" required placeholder="Ваше имя"> <!-- Поле имени -->
+                    </div>
+                    <div class="form-group"> <!-- Группа поля ввода -->
+                        <input type="email" id="email" required placeholder="Ваш email"> <!-- Поле email -->
+                    </div>
+                    <div class="form-group"> <!-- Группа поля ввода -->
+                        <textarea id="message" rows="5" required placeholder="Ваше сообщение"></textarea> <!-- Поле сообщения -->
+                    </div>
+                    <button type="submit" class="btn-primary"> <!-- Кнопка отправки -->
+                        <i class="fas fa-paper-plane"></i> <!-- Иконка отправки -->
+                        Отправить
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== ПОДВАЛ ==================== -->
+    <footer class="footer"> <!-- Подвал сайта -->
+        <div class="container"> <!-- Контейнер -->
+            <div class="footer-content"> <!-- Контент подвала -->
+                <div class="footer-logo"> <!-- Логотип в подвале -->
+                    <i class="fas fa-graduation-cap"></i> <!-- Иконка -->
+                    <span>УчебникAI</span> <!-- Название -->
+                </div>
+                <p>&copy; 2026 УчебникAI. Все права защищены.</p> <!-- Копирайт -->
+                <p class="footer-tagline">Образование доступно каждому</p> <!-- Слоган -->
+            </div>
+        </div>
+    </footer>
+
+    <!-- Подключение JavaScript файла -->
+    <script src="script.js"></script>
+</body>
+</html>

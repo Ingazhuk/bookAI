@@ -1,0 +1,560 @@
+/* ==================== БАЗОВЫЕ СТИЛИ ==================== */
+* { /* Сброс стандартных отступов для всех элементов */
+    margin: 0; /* Убираем внешние отступы */
+    padding: 0; /* Убираем внутренние отступы */
+    box-sizing: border-box; /* Включаем padding и border в общую ширину */
+}
+
+:root { /* CSS переменные для цветов */
+    --primary-blue: #1e3a8a; /* Тёмно-синий основной */
+    --secondary-blue: #3b82f6; /* Светло-синий акцентный */
+    --dark-blue: #0f172a; /* Очень тёмный синий */
+    --light-blue: #dbeafe; /* Очень светлый синий */
+    --white: #ffffff; /* Белый */
+    --gray: #64748b; /* Серый текст */
+    --light-gray: #f1f5f9; /* Светло-серый фон */
+}
+
+body { /* Стили для всего тела страницы */
+    font-family: 'Montserrat', sans-serif; /* Шрифт Montserrat */
+    line-height: 1.6; /* Межстрочный интервал */
+    color: #334155; /* Цвет текста */
+    overflow-x: hidden; /* Скрываем горизонтальную прокрутку */
+}
+
+.container { /* Ограничитель ширины контента */
+    max-width: 1200px; /* Максимальная ширина */
+    margin: 0 auto; /* Центрирование */
+    padding: 0 20px; /* Отступы по бокам */
+}
+
+/* ==================== НАВИГАЦИЯ ==================== */
+.navbar { /* Стили навигационной панели */
+    background: var(--dark-blue); /* Тёмно-синий фон */
+    color: var(--white); /* Белый текст */
+    padding: 1rem 0; /* Отступы сверху и снизу */
+    position: fixed; /* Фиксированное позиционирование */
+    width: 100%; /* Полная ширина */
+    top: 0; /* Приклеить к верху */
+    z-index: 1000; /* Поверх всех элементов */
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1); /* Тень */
+}
+
+.navbar .container { /* Контейнер внутри навигации */
+    display: flex; /* Flexbox для расположения элементов */
+    justify-content: space-between; /* Разнести по краям */
+    align-items: center; /* Выровнять по центру по вертикали */
+}
+
+.logo { /* Стили логотипа */
+    display: flex; /* Flexbox для иконки и текста */
+    align-items: center; /* Центрирование по вертикали */
+    font-size: 1.5rem; /* Размер шрифта */
+    font-weight: 700; /* Жирный шрифт */
+    gap: 10px; /* Отступ между иконкой и текстом */
+}
+
+.logo i { /* Иконка в логотипе */
+    color: var(--secondary-blue); /* Светло-синий цвет */
+    font-size: 2rem; /* Увеличенный размер */
+}
+
+.nav-links { /* Список ссылок навигации */
+    display: flex; /* Flexbox для горизонтального расположения */
+    list-style: none; /* Убираем маркеры списка */
+    gap: 2rem; /* Отступы между ссылками */
+}
+
+.nav-links a { /* Ссылки в навигации */
+    color: var(--white); /* Белый цвет */
+    text-decoration: none; /* Убираем подчёркивание */
+    font-weight: 600; /* Полужирный шрифт */
+    transition: color 0.3s; /* Плавная смена цвета */
+}
+
+.nav-links a:hover { /* При наведении на ссылку */
+    color: var(--secondary-blue); /* Светло-синий цвет */
+}
+
+.burger { /* Кнопка мобильного меню (скрыта на ПК) */
+    display: none; /* Скрываем по умолчанию */
+    cursor: pointer; /* Курсор-указатель */
+}
+
+.burger div { /* Полоски гамбургера */
+    width: 25px; /* Ширина полоски */
+    height: 3px; /* Толщина полоски */
+    background: var(--white); /* Белый цвет */
+    margin: 5px; /* Отступы между полосками */
+    transition: 0.3s; /* Плавная анимация */
+}
+
+/* ==================== ГЛАВНЫЙ ЭКРАН ==================== */
+.hero { /* Секция главного экрана */
+    background: linear-gradient(135deg, var(--dark-blue) 0%, var(--primary-blue) 100%); /* Градиентный фон */
+    color: var(--white); /* Белый текст */
+    padding: 150px 0 100px; /* Отступы (учитываем фиксированную навигацию) */
+    min-height: 100vh; /* Минимальная высота - весь экран */
+    display: flex; /* Flexbox для центрирования */
+    align-items: center; /* Центрирование по вертикали */
+}
+
+.hero .container { /* Контейнер героя */
+    display: flex; /* Flexbox для расположения контента */
+    align-items: center; /* Центрирование по вертикали */
+    justify-content: space-between; /* Разнести по краям */
+    gap: 50px; /* Отступ между колонками */
+}
+
+.hero-content { /* Левая колонка с текстом */
+    flex: 1; /* Занимает доступное пространство */
+    max-width: 600px; /* Максимальная ширина */
+}
+
+.hero-content h1 { /* Заголовок героя */
+    font-size: 3rem; /* Большой размер шрифта */
+    margin-bottom: 1rem; /* Отступ снизу */
+    line-height: 1.2; /* Межстрочный интервал */
+}
+
+.hero-content p { /* Подзаголовок */
+    font-size: 1.2rem; /* Размер шрифта */
+    margin-bottom: 2rem; /* Отступ снизу */
+    opacity: 0.9; /* Небольшая прозрачность */
+}
+
+.hero-image { /* Правая колонка с иконкой */
+    flex: 1; /* Занимает доступное пространство */
+    text-align: center; /* Центрирование */
+}
+
+.hero-image i { /* Большая иконка книги */
+    font-size: 15rem; /* Очень большой размер */
+    color: var(--light-blue); /* Светло-голубой цвет */
+    opacity: 0.3; /* Полупрозрачность */
+}
+
+/* Кнопки */
+.btn-primary { /* Основная кнопка */
+    display: inline-flex; /* Flexbox для иконки и текста */
+    align-items: center; /* Центрирование по вертикали */
+    gap: 10px; /* Отступ между иконкой и текстом */
+    background: var(--secondary-blue); /* Светло-синий фон */
+    color: var(--white); /* Белый текст */
+    padding: 15px 30px; /* Внутренние отступы */
+    border: none; /* Убираем границу */
+    border-radius: 50px; /* Скруглённые углы */
+    font-size: 1.1rem; /* Размер шрифта */
+    font-weight: 600; /* Полужирный */
+    cursor: pointer; /* Курсор-указатель */
+    text-decoration: none; /* Убираем подчёркивание */
+    transition: all 0.3s; /* Плавная анимация всех свойств */
+    box-shadow: 0 4px 15px rgba(59, 130, 246, 0.4); /* Тень */
+}
+
+.btn-primary:hover { /* При наведении на кнопку */
+    background: var(--primary-blue); /* Тёмно-синий фон */
+    transform: translateY(-2px); /* Небольшой подъём вверх */
+    box-shadow: 0 6px 20px rgba(59, 130, 246, 0.6); /* Увеличенная тень */
+}
+
+/* ==================== СЕКЦИИ ==================== */
+section { /* Общие стили для всех секций */
+    padding: 80px 0; /* Отступы сверху и снизу */
+}
+
+.section-title { /* Заголовки секций */
+    text-align: center; /* Центрирование */
+    font-size: 2.5rem; /* Размер шрифта */
+    color: var(--primary-blue); /* Тёмно-синий цвет */
+    margin-bottom: 3rem; /* Отступ снизу */
+    position: relative; /* Для псевдоэлемента */
+}
+
+.section-title::after { /* Линия под заголовком */
+    content: ''; /* Пустой контент */
+    display: block; /* Блочный элемент */
+    width: 80px; /* Ширина линии */
+    height: 4px; /* Толщина */
+    background: var(--secondary-blue); /* Светло-синий цвет */
+    margin: 15px auto 0; /* Центрирование */
+    border-radius: 2px; /* Скругление */
+}
+
+/* ==================== О ПРОЕКТЕ ==================== */
+.about { /* Секция "О проекте" */
+    background: var(--light-gray); /* Светло-серый фон */
+}
+
+.about-grid { /* Сетка карточек */
+    display: grid; /* Grid layout */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* Адаптивные колонки */
+    gap: 30px; /* Отступы между карточками */
+    margin-bottom: 50px; /* Отступ снизу */
+}
+
+.about-card { /* Карточка о проекте */
+    background: var(--white); /* Белый фон */
+    padding: 40px 30px; /* Внутренние отступы */
+    border-radius: 15px; /* Скруглённые углы */
+    text-align: center; /* Центрирование текста */
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08); /* Тень */
+    transition: transform 0.3s; /* Плавная анимация */
+}
+
+.about-card:hover { /* При наведении на карточку */
+    transform: translateY(-10px); /* Подъём вверх */
+}
+
+.icon-box { /* Контейнер иконки */
+    width: 80px; /* Ширина */
+    height: 80px; /* Высота */
+    background: var(--light-blue); /* Светло-голубой фон */
+    border-radius: 50%; /* Круг */
+    display: flex; /* Flexbox для центрирования */
+    align-items: center; /* Центрирование по вертикали */
+    justify-content: center; /* Центрирование по горизонтали */
+    margin: 0 auto 20px; /* Отступы */
+}
+
+.icon-box i { /* Иконка внутри */
+    font-size: 2rem; /* Размер */
+    color: var(--primary-blue); /* Тёмно-синий цвет */
+}
+
+.about-card h3 { /* Заголовок карточки */
+    color: var(--primary-blue); /* Тёмно-синий */
+    margin-bottom: 15px; /* Отступ снизу */
+    font-size: 1.5rem; /* Размер */
+}
+
+.about-card p { /* Текст карточки */
+    color: var(--gray); /* Серый цвет */
+    line-height: 1.8; /* Межстрочный интервал */
+}
+
+.about-text { /* Текстовый блок о миссии */
+    max-width: 800px; /* Максимальная ширина */
+    margin: 0 auto; /* Центрирование */
+    text-align: center; /* Центрирование текста */
+    padding: 40px; /* Внутренние отступы */
+    background: var(--white); /* Белый фон */
+    border-radius: 15px; /* Скругление */
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08); /* Тень */
+}
+
+.about-text h3 { /* Заголовок миссии */
+    color: var(--primary-blue); /* Тёмно-синий */
+    font-size: 2rem; /* Размер */
+    margin-bottom: 20px; /* Отступ снизу */
+}
+
+.about-text p { /* Текст миссии */
+    color: var(--gray); /* Серый */
+    margin-bottom: 15px; /* Отступ снизу */
+    line-height: 1.8; /* Интервал */
+}
+
+/* ==================== КАК ПОЛЬЗОВАТЬСЯ ==================== */
+.how-to-use { /* Секция инструкции */
+    background: var(--white); /* Белый фон */
+}
+
+.steps { /* Контейнер шагов */
+    display: flex; /* Flexbox */
+    justify-content: space-around; /* Распределить равномерно */
+    flex-wrap: wrap; /* Перенос на новую строку */
+    gap: 40px; /* Отступы */
+}
+
+.step { /* Отдельный шаг */
+    flex: 1; /* Растягиваться */
+    min-width: 250px; /* Минимальная ширина */
+    max-width: 300px; /* Максимальная ширина */
+    text-align: center; /* Центрирование */
+    position: relative; /* Для позиционирования */
+}
+
+.step-number { /* Номер шага */
+    width: 50px; /* Ширина */
+    height: 50px; /* Высота */
+    background: var(--primary-blue); /* Тёмно-синий */
+    color: var(--white); /* Белый текст */
+    border-radius: 50%; /* Круг */
+    display: flex; /* Flexbox */
+    align-items: center; /* Центрирование */
+    justify-content: center; /* Центрирование */
+    font-size: 1.5rem; /* Размер шрифта */
+    font-weight: 700; /* Жирный */
+    margin: 0 auto 20px; /* Отступы */
+}
+
+.step-icon { /* Иконка шага */
+    width: 100px; /* Ширина */
+    height: 100px; /* Высота */
+    background: var(--light-blue); /* Светло-голубой */
+    border-radius: 50%; /* Круг */
+    display: flex; /* Flexbox */
+    align-items: center; /* Центрирование */
+    justify-content: center; /* Центрирование */
+    margin: 0 auto 20px; /* Отступы */
+}
+
+.step-icon i { /* Иконка внутри */
+    font-size: 2.5rem; /* Размер */
+    color: var(--primary-blue); /* Тёмно-синий */
+}
+
+.step h3 { /* Заголовок шага */
+    color: var(--primary-blue); /* Тёмно-синий */
+    margin-bottom: 15px; /* Отступ */
+    font-size: 1.3rem; /* Размер */
+}
+
+.step p { /* Описание шага */
+    color: var(--gray); /* Серый */
+    line-height: 1.6; /* Интервал */
+}
+
+/* ==================== ПРЕИМУЩЕСТВА ==================== */
+.features { /* Секция преимуществ */
+    background: var(--dark-blue); /* Тёмно-синий фон */
+    color: var(--white); /* Белый текст */
+}
+
+.features .section-title { /* Заголовок в тёмной секции */
+    color: var(--white); /* Белый */
+}
+
+.features-grid { /* Сетка преимуществ */
+    display: grid; /* Grid */
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* Адаптивные колонки */
+    gap: 30px; /* Отступы */
+}
+
+.feature { /* Отдельное преимущество */
+    display: flex; /* Flexbox */
+    align-items: flex-start; /* Выравнивание по верху */
+    gap: 15px; /* Отступ */
+    padding: 20px; /* Внутренние отступы */
+}
+
+.feature i { /* Иконка преимущества */
+    font-size: 2rem; /* Размер */
+    color: var(--secondary-blue); /* Светло-синий */
+    flex-shrink: 0; /* Не сжимать */
+}
+
+.feature h4 { /* Заголовок преимущества */
+    margin-bottom: 10px; /* Отступ */
+    font-size: 1.2rem; /* Размер */
+}
+
+.feature p { /* Описание */
+    opacity: 0.8; /* Прозрачность */
+    font-size: 0.95rem; /* Размер */
+}
+
+/* ==================== КОНТАКТЫ ==================== */
+.contacts { /* Секция контактов */
+    background: var(--light-gray); /* Светло-серый фон */
+}
+
+.contacts-wrapper { /* Обёртка контактов */
+    display: grid; /* Grid */
+    grid-template-columns: 1fr 1fr; /* Две колонки */
+    gap: 50px; /* Отступ */
+    background: var(--white); /* Белый фон */
+    padding: 50px; /* Внутренние отступы */
+    border-radius: 15px; /* Скругление */
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08); /* Тень */
+}
+
+.contact-info { /* Информация о контактах */
+    display: flex; /* Flexbox */
+    flex-direction: column; /* Вертикальное направление */
+    gap: 30px; /* Отступы */
+}
+
+.contact-item { /* Отдельный контакт */
+    display: flex; /* Flexbox */
+    align-items: center; /* Центрирование */
+    gap: 20px; /* Отступ */
+}
+
+.contact-item i { /* Иконка контакта */
+    width: 50px; /* Ширина */
+    height: 50px; /* Высота */
+    background: var(--light-blue); /* Светло-голубой */
+    border-radius: 50%; /* Круг */
+    display: flex; /* Flexbox */
+    align-items: center; /* Центрирование */
+    justify-content: center; /* Центрирование */
+    color: var(--primary-blue); /* Тёмно-синий */
+    font-size: 1.2rem; /* Размер */
+}
+
+.contact-item h4 { /* Заголовок контакта */
+    color: var(--primary-blue); /* Тёмно-синий */
+    margin-bottom: 5px; /* Отступ */
+}
+
+.contact-item p { /* Текст контакта */
+    color: var(--gray); /* Серый */
+}
+
+.social-links { /* Социальные сети */
+    display: flex; /* Flexbox */
+    gap: 15px; /* Отступы */
+    margin-top: 20px; /* Отступ сверху */
+}
+
+.social-link { /* Ссылка на соцсеть */
+    width: 45px; /* Ширина */
+    height: 45px; /* Высота */
+    background: var(--primary-blue); /* Тёмно-синий */
+    color: var(--white); /* Белый */
+    border-radius: 50%; /* Круг */
+    display: flex; /* Flexbox */
+    align-items: center; /* Центрирование */
+    justify-content: center; /* Центрирование */
+    text-decoration: none; /* Без подчёркивания */
+    transition: all 0.3s; /* Анимация */
+}
+
+.social-link:hover { /* При наведении */
+    background: var(--secondary-blue); /* Светло-синий */
+    transform: translateY(-3px); /* Подъём */
+}
+
+/* Форма контактов */
+.contact-form { /* Форма обратной связи */
+    display: flex; /* Flexbox */
+    flex-direction: column; /* Вертикально */
+    gap: 20px; /* Отступы */
+}
+
+.contact-form h3 { /* Заголовок формы */
+    color: var(--primary-blue); /* Тёмно-синий */
+    margin-bottom: 10px; /* Отступ */
+}
+
+.form-group { /* Группа поля ввода */
+    display: flex; /* Flexbox */
+    flex-direction: column; /* Вертикально */
+}
+
+.form-group input, /* Поля ввода */
+.form-group textarea {
+    padding: 15px; /* Внутренние отступы */
+    border: 2px solid #e2e8f0; /* Граница */
+    border-radius: 8px; /* Скругление */
+    font-family: inherit; /* Наследовать шрифт */
+    font-size: 1rem; /* Размер */
+    transition: border-color 0.3s; /* Анимация границы */
+}
+
+.form-group input:focus, /* При фокусе на поле */
+.form-group textarea:focus {
+    outline: none; /* Убрать стандартную обводку */
+    border-color: var(--secondary-blue); /* Светло-синяя граница */
+}
+
+.form-group textarea { /* Текстовое поле */
+    resize: vertical; /* Вертикальное изменение размера */
+}
+
+/* ==================== ПОДВАЛ ==================== */
+.footer { /* Подвал сайта */
+    background: var(--dark-blue); /* Тёмно-синий */
+    color: var(--white); /* Белый текст */
+    padding: 40px 0 20px; /* Отступы */
+    text-align: center; /* Центрирование */
+}
+
+.footer-content { /* Контент подвала */
+    display: flex; /* Flexbox */
+    flex-direction: column; /* Вертикально */
+    align-items: center; /* Центрирование */
+    gap: 15px; /* Отступы */
+}
+
+.footer-logo { /* Логотип в подвале */
+    display: flex; /* Flexbox */
+    align-items: center; /* Центрирование */
+    gap: 10px; /* Отступ */
+    font-size: 1.5rem; /* Размер */
+    font-weight: 700; /* Жирный */
+}
+
+.footer-logo i { /* Иконка */
+    color: var(--secondary-blue); /* Светло-синий */
+}
+
+.footer p { /* Текст подвала */
+    opacity: 0.8; /* Прозрачность */
+}
+
+.footer-tagline { /* Слоган */
+    color: var(--secondary-blue); /* Светло-синий */
+    font-style: italic; /* Курсив */
+}
+
+/* ==================== АДАПТИВНОСТЬ ==================== */
+@media screen and (max-width: 768px) { /* Для экранов меньше 768px */
+    .nav-links { /* Навигация */
+        position: absolute; /* Абсолютное позиционирование */
+        right: 0px; /* Справа */
+        height: 92vh; /* Высота */
+        top: 68px; /* Отступ сверху */
+        background: var(--dark-blue); /* Тёмный фон */
+        display: flex; /* Flexbox */
+        flex-direction: column; /* Вертикально */
+        align-items: center; /* Центрирование */
+        width: 50%; /* Половина ширины */
+        transform: translateX(100%); /* Скрыть справа */
+        transition: transform 0.5s ease-in; /* Анимация */
+        padding-top: 50px; /* Отступ сверху */
+    }
+    
+    .nav-links.nav-active { /* Когда меню активно */
+        transform: translateX(0%); /* Показать */
+    }
+    
+    .burger { /* Показать гамбургер */
+        display: block; /* Показываем */
+    }
+    
+    .hero .container { /* Герой на мобильных */
+        flex-direction: column; /* Вертикально */
+        text-align: center; /* Центрирование */
+    }
+    
+    .hero-content h1 { /* Заголовок героя */
+        font-size: 2rem; /* Меньше размер */
+    }
+    
+    .hero-image i { /* Иконка героя */
+        font-size: 8rem; /* Меньше размер */
+    }
+    
+    .contacts-wrapper { /* Контакты на мобильных */
+        grid-template-columns: 1fr; /* Одна колонка */
+        padding: 30px; /* Меньше отступы */
+    }
+    
+    .steps { /* Шаги на мобильных */
+        flex-direction: column; /* Вертикально */
+        align-items: center; /* Центрирование */
+    }
+}
+
+@media screen and (max-width: 480px) { /* Для очень маленьких экранов */
+    .hero-content h1 { /* Ещё меньше заголовок */
+        font-size: 1.5rem; 
+    }
+    
+    .section-title { /* Заголовки секций */
+        font-size: 1.8rem; 
+    }
+}
